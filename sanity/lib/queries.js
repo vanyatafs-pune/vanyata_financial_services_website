@@ -42,7 +42,9 @@ export const postBySlugQuery = `*[
 }`
 
 // Cache tagged with 'post' so the Sanity webhook can revalidate on publish.
-const FETCH_OPTIONS = { next: { tags: ['post'] } }
+
+// const FETCH_OPTIONS = { next: { tags: ['post'] } }
+const FETCH_OPTIONS = { cache: 'no-store' }
 
 export async function getPosts() {
   return sanityClient.fetch(postListQuery, {}, FETCH_OPTIONS)

@@ -28,9 +28,17 @@ export async function POST(request) {
     // Refresh the blog list, the affected article, and the sitemap.
     revalidateTag('post')
     revalidatePath('/blogs')
-    if (body?.slug) {
-      revalidatePath(`/blogs/${body.slug}`)
-    }
+    // if (body?.slug) {
+    //   revalidatePath(`/blogs/${body.slug}`)
+    // }
+    const slug =
+  typeof body?.slug === 'string'
+    ? body.slug
+    : body?.slug?.current
+
+if (slug) {
+  revalidatePath(`/blogs/${slug}`)
+}
     revalidatePath('/sitemap.xml')
 
     return NextResponse.json({ revalidated: true, slug: body?.slug || null, now: Date.now() })
