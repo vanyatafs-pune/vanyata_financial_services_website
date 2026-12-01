@@ -13,6 +13,6 @@ export const FAQ = [
   },
   {
     q: 'Where is your office in Pune?',
-    a: 'Our office is at Office No. 216, Paras Chamber, 2nd Floor, Above Bank of India, Behind Laxminarayan Theatre, Swargate, Pune 411009.',
+    a: 'Our office is at Office No. 304, Ashayog, 3rd Floor, 2104, Sane Guruji Road, behind S.P. College, Vijayanagar Colony, Sadashiv Peth, Pune - 411030, Maharashtra',
   },
 ]

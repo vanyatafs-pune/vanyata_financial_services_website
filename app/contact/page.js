@@ -15,7 +15,7 @@ export default function ContactPage() {
     <>
       <PageHeader
         title="A straightforward, no-pressure consultation."
-        subtitle="Have a loan requirement, an insurance question, or simply need a second opinion before you approach a bank? Vanyata Financial Services is based in Swargate, Pune, and works with individuals, MSMEs and builders across the city on everything from business loans and home loans to construction finance and insurance advisory."
+        subtitle="Have a loan requirement, an insurance question, or simply need a second opinion before you approach a bank? Vanyata Financial Services is based in Pune, and works with individuals, MSMEs and builders across the city on everything from business loans and home loans to construction finance and insurance advisory."
       />
       <ContactCTA
         heading="Reach out. We listen first."

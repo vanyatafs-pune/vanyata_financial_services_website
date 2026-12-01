@@ -104,7 +104,9 @@ export default function PrivacyPolicyPage() {
     <p>
         <strong>Vanyata Financial Services Private Limited</strong>
         <br></br>
-        Office No. 216, Paras Chamber, 2nd Floor, Above Bank of India, Behind Laxminarayan Theatre, Swargate, Parvati, Pune – 411009
+        
+        Office No. 304, Ashayog, 3rd Floor, 2104, Sane Guruji Road, behind S.P. College, 
+        Vijayanagar Colony, Sadashiv Peth, Pune, Maharashtra 411030
     </p>
 
     <p>

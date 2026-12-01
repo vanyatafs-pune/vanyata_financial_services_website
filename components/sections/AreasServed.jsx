@@ -16,14 +16,13 @@ export default function AreasServed() {
             </Reveal>
             <Reveal delay={0.15}>
               <p className="mt-6 text-[15.5px] leading-[1.75] text-brand-secondary/70">
-                Based in Swargate, we assist individuals, MSMEs and builders across Pune and
+                Based in Pune, we assist individuals, MSMEs and builders across Pune and
                 PCMC in person at our office, or over a call and WhatsApp anywhere in the city.
               </p>
             </Reveal>
             <Reveal delay={0.25}>
               <p className="mt-4 text-[15.5px] leading-[1.75] text-brand-secondary/70">
-                Our office is easy to reach from Swargate bus stand and metro station, above
-                Bank of India, behind Laxminarayan Theatre.
+               Our office is easily accessible from Deccan Gymkhana and nearby metro stations, located on Sane Guruji Road, behind S.P. College, in Vijayanagar Colony, Sadashiv Peth.
               </p>
             </Reveal>
           </div>
@@ -38,7 +37,7 @@ export default function AreasServed() {
                   style={{ border: 0 }}
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
-                  title="Vanyata Financial Services, Paras Chamber, Swargate, Pune"
+                  title="Vanyata Financial Services, Ashayog, Sadashiv Peth, Pune"
                   allowFullScreen
                 />
               </div>

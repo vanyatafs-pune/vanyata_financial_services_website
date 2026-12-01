@@ -18,11 +18,8 @@ export default function TermsAndConditionsPage() {
       <section className="bg-white pb-24 pt-4 sm:pb-28">
         <Container>
           <div className="mx-auto max-w-3xl space-y-6 text-[16px] leading-[1.8] text-brand-secondary/80">
-            {/* <p>
-              This Terms & Conditions content will be provided by Vanyata Financial Services and
-              published here.
-            </p> */}
-            <p>These Terms and Conditions set out the basis on which you may use the website and services offered by Vanyata Financial Services Private Limited ("Vanyata", "the Company", "we", "us" or "our"). Our registered office is at Office No. 216, Paras Chamber, 2nd Floor, Above Bank of India, Behind Laxminarayan Theatre, Swargate, Parvati, Pune – 411009, Maharashtra.</p>
+            
+            <p>These Terms and Conditions set out the basis on which you may use the website and services offered by Vanyata Financial Services Private Limited ("Vanyata", "the Company", "we", "us" or "our"). Our registered office is at Office No. 304, Ashayog, 3rd Floor, 2104, Sane Guruji Road, behind S.P. College, Vijayanagar Colony, Sadashiv Peth, Pune - 411030, Maharashtra.</p>
 
     <p>Please read these Terms carefully before you use our website or engage our services. By visiting this website, submitting an enquiry, sharing your documents with us, or availing any of our services, you agree to be bound by these Terms. If you do not agree with any part of these Terms, we would request you not to use our website or services.</p>
 
@@ -108,7 +105,9 @@ export default function TermsAndConditionsPage() {
     
     <p>
         <strong>Vanyata Financial Services Private Limited</strong><br></br>
-        Office No. 216, Paras Chamber, 2nd Floor, Above Bank of India, Behind Laxminarayan Theatre, Swargate, Parvati, Pune – 411009
+      
+        Office No. 304, Ashayog, 3rd Floor, 2104, Sane Guruji Road, behind S.P. College, 
+        Vijayanagar Colony, Sadashiv Peth, Pune - 411030
     </p>
 
     <p>
