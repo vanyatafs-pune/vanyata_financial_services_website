@@ -83,7 +83,7 @@ function Slider({ label, value, min, max, step, onChange, format }) {
             if (e.key === 'Enter') e.currentTarget.blur()
           }}
           aria-label={`${label} value`}
-          className="w-32 max-w-[55%] rounded border border-brand-primary/15 bg-white px-2 py-1 text-right font-numeric text-[18px] font-semibold tracking-tight text-brand-secondary focus:border-brand-primary focus:outline-none"
+          className="w-40 max-w-[55%] rounded border border-brand-primary/15 bg-white px-2 py-1 text-right font-numeric text-[18px] font-semibold tracking-tight text-brand-secondary focus:border-brand-primary focus:outline-none"
         />
       </div>
 
@@ -118,12 +118,25 @@ function Slider({ label, value, min, max, step, onChange, format }) {
  * passing the appropriate defaults.
  */
 export default function EmiCalculator({
+  // defaultAmount = 3000000,
+  // defaultRate = 8.5,
+  // defaultTenureYears = 20,
+  // amountMin = 100000,
+  // amountMax = 30000000,
+  // amountStep = 50000,
+  // rateMin = 5,
+  // rateMax = 24,
+  // rateStep = 0.05,
+  // tenureMin = 1,
+  // tenureMax = 30,
+  // tenureStep = 1,
+  // label = 'Loan',
   defaultAmount = 3000000,
   defaultRate = 8.5,
   defaultTenureYears = 20,
   amountMin = 100000,
-  amountMax = 30000000,
-  amountStep = 50000,
+  amountMax = 2000000000,   // 200 Cr
+  amountStep = 100000,      // was 50000
   rateMin = 5,
   rateMax = 24,
   rateStep = 0.05,
@@ -231,7 +244,7 @@ export default function EmiCalculator({
                   <div className="text-[10.5px] font-medium uppercase tracking-[0.22em] text-brand-primary/60">
                     Monthly EMI
                   </div>
-                  <div className="font-numeric mt-1 text-[clamp(1.4rem,2.5vw,1.9rem)] font-semibold tracking-tight text-brand-secondary">
+                  <div className="font-numeric mt-1 text-[clamp(1.1rem,2vw,1.5rem)] font-semibold tracking-tight text-brand-secondary">
                     {formatINR(summary.emi)}
                   </div>
                 </div>
